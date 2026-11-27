@@ -46,23 +46,23 @@ MAKEFUN_INPUT_DIR=practice/input MAKEFUN_OUTPUT_DIR=out node main.ts
 
 Membaca `/input/<id>/image.png` (atau `$MAKEFUN_INPUT_DIR`) dan menulis
 `/output/<id>/image.png` (atau `$MAKEFUN_OUTPUT_DIR`) untuk 8 instance
-dalam satu run, di dalam batas 60 detik (sekitar 43 detik di mesin
+dalam satu run, di dalam batas 60 detik (sekitar 44 detik di mesin
 lokal).
 
 ## Hasil lokal (practice set, kit scorer)
 
 | instance | tema | scale | hasil | poin |
 |----------|------|-------|-------|------|
-| i001 | flat | 13.547 | 11.602 | 762 |
-| i002 | rich | 55.063 | 48.790 | 743 |
-| i003 | alpha | 107.892 | 93.889 | 753 |
-| i004 | grey | 110.521 | 95.800 | 755 |
-| i005 | flat | 18.669 | 15.686 | 773 |
-| i006 | rich | 185.295 | 167.491 | 731 |
-| i007 | alpha | 64.285 | 56.386 | 749 |
-| i008 | grey | 26.807 | 23.650 | 745 |
+| i001 | flat | 13.547 | 11.973 | 744 |
+| i002 | rich | 55.063 | 49.491 | 734 |
+| i003 | alpha | 107.892 | 97.367 | 732 |
+| i004 | grey | 110.521 | 97.652 | 744 |
+| i005 | flat | 18.669 | 16.137 | 757 |
+| i006 | rich | 185.295 | 169.676 | 723 |
+| i007 | alpha | 64.285 | 58.844 | 723 |
+| i008 | grey | 26.807 | 24.015 | 736 |
 
-Skor practice: **751.409** (baseline fixed-paeth 1.0.0: 420.399; skala
+Skor practice: **736.667** (baseline fixed-paeth 1.0.0: 420.399; skala
 make.fun sendiri: 666.667). Semua 8 instance exact dan passed, dan dua
 eksekusi penuh menulis byte yang identik.
 
